@@ -1,0 +1,42 @@
+{
+  "project_name": "منصة إدارة التدريب",
+  "project_type": "school_management",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "trainers",
+    "trainees",
+    "courses"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_trainers",
+    "list_trainees",
+    "list_courses",
+    "add_course",
+    "add_trainer",
+    "add_trainee"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login"
+    ],
+    "user": [
+      "index",
+      "list_trainers",
+      "list_trainees",
+      "list_courses"
+    ],
+    "admin": [
+      "index",
+      "list_trainers",
+      "list_trainees",
+      "list_courses",
+      "add_course",
+      "add_trainer",
+      "add_trainee"
+    ]
+  }
+}
